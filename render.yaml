@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: csharp-academy-compiler-api
+    env: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
